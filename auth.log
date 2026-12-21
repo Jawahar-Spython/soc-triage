@@ -1,0 +1,82 @@
+Dec 21 08:01:12 web-srv-01 sshd[1041]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 21 08:02:44 web-srv-01 sudo[1088]:   deploy : TTY=pts/0 ; PWD=/srv/app ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 21 08:03:09 web-srv-01 sshd[1041]: pam_unix(sshd:session): session closed for user deploy
+Dec 21 08:05:18 app-srv-02 sshd[1102]: Accepted publickey for a.patel from 10.10.2.14 port 52410 ssh2
+Dec 21 08:05:19 app-srv-02 sshd[1102]: pam_unix(sshd:session): session opened for user a.patel by (uid=0)
+Dec 21 08:07:31 db-srv-01 sshd[1140]: Accepted publickey for svc_mon from 10.10.1.5 port 49122 ssh2
+Dec 21 08:08:04 db-srv-01 sshd[1140]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 08:10:12 web-srv-01 sshd[1188]: Accepted publickey for l.chen from 10.10.2.21 port 53110 ssh2
+Dec 21 08:12:45 web-srv-01 sudo[1201]:   l.chen : TTY=pts/1 ; PWD=/home/l.chen ; USER=root ; COMMAND=/usr/bin/tail -n 20 /var/log/nginx/access.log
+Dec 21 08:14:02 app-srv-02 sshd[1230]: Failed password for a.patel from 10.10.2.14 port 52488 ssh2
+Dec 21 08:14:15 app-srv-02 sshd[1230]: Accepted publickey for a.patel from 10.10.2.14 port 52490 ssh2
+Dec 21 08:16:33 web-srv-01 sshd[1277]: pam_unix(sshd:session): session closed for user l.chen
+Dec 21 08:18:10 db-srv-01 sshd[1301]: Accepted publickey for svc_mon from 10.10.1.5 port 49180 ssh2
+Dec 21 08:19:00 db-srv-01 sshd[1301]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 08:21:27 web-srv-01 sshd[1344]: Accepted publickey for m.davis from 10.10.2.33 port 54012 ssh2
+Dec 21 08:23:11 web-srv-01 sshd[1344]: pam_unix(sshd:session): session opened for user m.davis by (uid=0)
+Dec 21 08:25:48 app-srv-02 sshd[1390]: Accepted publickey for deploy from 10.10.1.20 port 51002 ssh2
+Dec 21 08:27:02 app-srv-02 sudo[1405]:   deploy : TTY=pts/0 ; PWD=/opt/service ; USER=root ; COMMAND=/usr/bin/journalctl -u app --since "10 min ago"
+Dec 21 08:28:19 app-srv-02 sshd[1390]: pam_unix(sshd:session): session closed for user deploy
+Dec 21 08:30:05 db-srv-01 sshd[1441]: Accepted publickey for svc_mon from 10.10.1.5 port 49215 ssh2
+Dec 21 08:30:42 db-srv-01 sshd[1441]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 08:32:18 web-srv-01 sshd[1478]: Accepted publickey for r.kim from 10.10.2.45 port 55210 ssh2
+Dec 21 08:33:50 web-srv-01 sshd[1478]: pam_unix(sshd:session): session opened for user r.kim by (uid=0)
+Dec 21 08:35:04 app-srv-02 sshd[1510]: Accepted publickey for s.garcia from 10.10.2.52 port 56011 ssh2
+Dec 21 08:36:40 app-srv-02 sshd[1510]: pam_unix(sshd:session): session closed for user s.garcia
+Dec 21 08:38:15 db-srv-01 sshd[1549]: Accepted publickey for svc_mon from 10.10.1.5 port 49300 ssh2
+Dec 21 08:39:01 db-srv-01 sshd[1549]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 08:41:22 web-srv-01 sshd[1580]: pam_unix(sshd:session): session closed for user m.davis
+Dec 21 08:42:55 web-srv-01 sshd[1604]: Accepted publickey for deploy from 10.10.1.20 port 51109 ssh2
+Dec 21 08:44:12 web-srv-01 sudo[1618]:   deploy : TTY=pts/2 ; PWD=/srv/app ; USER=root ; COMMAND=/usr/bin/df -h
+Dec 21 08:45:30 web-srv-01 sshd[1604]: pam_unix(sshd:session): session closed for user deploy
+Dec 21 08:47:19 app-srv-02 sshd[1650]: Accepted publickey for j.miller from 10.10.2.18 port 50221 ssh2
+Dec 21 08:48:03 app-srv-02 sshd[1650]: pam_unix(sshd:session): session opened for user j.miller by (uid=0)
+Dec 21 08:50:11 db-srv-01 sshd[1688]: Accepted publickey for svc_mon from 10.10.1.5 port 49341 ssh2
+Dec 21 08:51:00 db-srv-01 sshd[1688]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 08:53:40 web-srv-01 sshd[1720]: Accepted publickey for k.nguyen from 10.10.2.61 port 57042 ssh2
+Dec 21 08:55:12 web-srv-01 sshd[1720]: pam_unix(sshd:session): session closed for user k.nguyen
+Dec 21 08:57:08 app-srv-02 sshd[1762]: pam_unix(sshd:session): session closed for user j.miller
+Dec 21 08:59:24 db-srv-01 sshd[1795]: Accepted publickey for svc_mon from 10.10.1.5 port 49402 ssh2
+Dec 21 09:00:15 db-srv-01 sshd[1795]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 09:02:31 web-srv-01 sshd[1821]: Accepted publickey for l.chen from 10.10.2.21 port 53290 ssh2
+Dec 21 09:04:08 web-srv-01 sshd[1821]: pam_unix(sshd:session): session opened for user l.chen by (uid=0)
+Dec 21 09:06:19 app-srv-02 sshd[1860]: Accepted publickey for a.patel from 10.10.2.14 port 52611 ssh2
+Dec 21 09:08:00 app-srv-02 sshd[1860]: pam_unix(sshd:session): session closed for user a.patel
+Dec 21 09:09:44 db-srv-01 sshd[1892]: Accepted publickey for svc_mon from 10.10.1.5 port 49480 ssh2
+Dec 21 09:10:05 app-srv-02 sshd[1901]: Failed password for invalid user admin from 203.0.113.45 port 44102 ssh2
+Dec 21 09:10:28 app-srv-02 sshd[1902]: Failed password for root from 203.0.113.45 port 44118 ssh2
+Dec 21 09:10:51 app-srv-02 sshd[1903]: Failed password for j.miller from 203.0.113.45 port 44129 ssh2
+Dec 21 09:11:14 app-srv-02 sshd[1904]: Failed password for j.miller from 203.0.113.45 port 44140 ssh2
+Dec 21 09:11:39 app-srv-02 sshd[1905]: Failed password for j.miller from 203.0.113.45 port 44156 ssh2
+Dec 21 09:12:08 app-srv-02 sshd[1906]: Failed password for j.miller from 203.0.113.45 port 44171 ssh2
+Dec 21 09:12:45 web-srv-01 sshd[1910]: pam_unix(sshd:session): session closed for user l.chen
+Dec 21 09:13:02 app-srv-02 sshd[1914]: Accepted password for j.miller from 203.0.113.45 port 44201 ssh2
+Dec 21 09:13:03 app-srv-02 sshd[1914]: pam_unix(sshd:session): session opened for user j.miller by (uid=0)
+Dec 21 09:15:20 db-srv-01 sshd[1940]: Accepted publickey for svc_mon from 10.10.1.5 port 49511 ssh2
+Dec 21 09:16:04 db-srv-01 sshd[1940]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 09:18:30 web-srv-01 sshd[1980]: Accepted publickey for deploy from 10.10.1.20 port 51233 ssh2
+Dec 21 09:19:14 web-srv-01 sudo[1991]:   deploy : TTY=pts/0 ; PWD=/srv/app ; USER=root ; COMMAND=/usr/bin/uptime
+Dec 21 09:20:02 web-srv-01 sshd[1980]: pam_unix(sshd:session): session closed for user deploy
+Dec 21 09:22:18 app-srv-02 sshd[2015]: Accepted publickey for r.kim from 10.10.2.45 port 55411 ssh2
+Dec 21 09:24:09 app-srv-02 sshd[2015]: pam_unix(sshd:session): session closed for user r.kim
+Dec 21 09:26:11 db-srv-01 sshd[2044]: Accepted publickey for svc_mon from 10.10.1.5 port 49610 ssh2
+Dec 21 09:27:05 db-srv-01 sshd[2044]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 09:29:40 web-srv-01 sshd[2078]: Accepted publickey for s.garcia from 10.10.2.52 port 56190 ssh2
+Dec 21 09:31:15 web-srv-01 sshd[2078]: pam_unix(sshd:session): session closed for user s.garcia
+Dec 21 09:33:22 app-srv-02 sshd[2109]: Failed password for m.davis from 10.10.2.33 port 54188 ssh2
+Dec 21 09:33:41 app-srv-02 sshd[2109]: Accepted publickey for m.davis from 10.10.2.33 port 54192 ssh2
+Dec 21 09:35:18 db-srv-01 sshd[2140]: Accepted publickey for svc_mon from 10.10.1.5 port 49688 ssh2
+Dec 21 09:36:00 db-srv-01 sshd[2140]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 09:38:44 web-srv-01 sshd[2172]: Accepted publickey for k.nguyen from 10.10.2.61 port 57210 ssh2
+Dec 21 09:40:12 web-srv-01 sshd[2172]: pam_unix(sshd:session): session closed for user k.nguyen
+Dec 21 09:42:30 app-srv-02 sshd[2201]: Accepted publickey for deploy from 10.10.1.20 port 51344 ssh2
+Dec 21 09:43:18 app-srv-02 sudo[2214]:   deploy : TTY=pts/1 ; PWD=/opt/service ; USER=root ; COMMAND=/usr/bin/ls -la /var/log
+Dec 21 09:44:05 app-srv-02 sshd[2201]: pam_unix(sshd:session): session closed for user deploy
+Dec 21 09:46:21 db-srv-01 sshd[2249]: Accepted publickey for svc_mon from 10.10.1.5 port 49742 ssh2
+Dec 21 09:47:08 db-srv-01 sshd[2249]: pam_unix(sshd:session): session closed for user svc_mon
+Dec 21 09:49:15 web-srv-01 sshd[2280]: Accepted publickey for a.patel from 10.10.2.14 port 52790 ssh2
+Dec 21 09:50:44 web-srv-01 sshd[2280]: pam_unix(sshd:session): session closed for user a.patel
+Dec 21 09:52:33 app-srv-02 sshd[2311]: Accepted publickey for l.chen from 10.10.2.21 port 53411 ssh2
+Dec 21 09:54:12 app-srv-02 sshd[2311]: pam_unix(sshd:session): session closed for user l.chen
+Dec 21 09:56:40 db-srv-01 sshd[2345]: Accepted publickey for svc_mon from 10.10.1.5 port 49812 ssh2
+Dec 21 09:57:29 db-srv-01 sshd[2345]: pam_unix(sshd:session): session closed for user svc_mon

@@ -1,0 +1,55 @@
+timestamp,host,source_ip,user,category,process_name,message
+2026-12-21T08:01:40Z,WKSTN-14,10.10.2.14,a.patel,logon_success,winlogon.exe,Interactive workstation sign-in
+2026-12-21T08:03:22Z,WKSTN-14,10.10.2.14,a.patel,process_normal,outlook.exe,Started email client
+2026-12-21T08:05:11Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T08:07:45Z,WKSTN-21,10.10.2.21,l.chen,logon_success,winlogon.exe,Interactive workstation sign-in
+2026-12-21T08:09:12Z,WKSTN-21,10.10.2.21,l.chen,process_normal,chrome.exe,Started web browser
+2026-12-21T08:11:30Z,FILE-SRV-01,10.10.1.20,system,service_status,services.exe,Scheduled backup service completed
+2026-12-21T08:13:58Z,WKSTN-33,10.10.2.33,m.davis,logon_success,winlogon.exe,Interactive workstation sign-in
+2026-12-21T08:15:40Z,WKSTN-33,10.10.2.33,m.davis,process_normal,teams.exe,Started collaboration client
+2026-12-21T08:18:05Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T08:20:19Z,WKSTN-45,10.10.2.45,r.kim,logon_success,winlogon.exe,Interactive workstation sign-in
+2026-12-21T08:22:48Z,WKSTN-45,10.10.2.45,r.kim,process_normal,code.exe,Started code editor
+2026-12-21T08:25:14Z,WKSTN-52,10.10.2.52,s.garcia,logon_success,winlogon.exe,Interactive workstation sign-in
+2026-12-21T08:27:33Z,WKSTN-52,10.10.2.52,s.garcia,process_normal,excel.exe,Started spreadsheet application
+2026-12-21T08:30:02Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T08:32:41Z,WKSTN-61,10.10.2.61,k.nguyen,logon_success,winlogon.exe,Interactive workstation sign-in
+2026-12-21T08:34:55Z,WKSTN-61,10.10.2.61,k.nguyen,process_normal,slack.exe,Started messaging client
+2026-12-21T08:37:20Z,WKSTN-18,10.10.2.18,j.miller,logon_success,winlogon.exe,Interactive workstation sign-in
+2026-12-21T08:39:44Z,WKSTN-18,10.10.2.18,j.miller,process_normal,outlook.exe,Started email client
+2026-12-21T08:42:10Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T08:44:38Z,FILE-SRV-01,10.10.1.20,deploy,process_normal,robocopy.exe,Routine log archive sync
+2026-12-21T08:47:05Z,WKSTN-14,10.10.2.14,a.patel,process_normal,chrome.exe,Opened intranet portal
+2026-12-21T08:49:29Z,WKSTN-21,10.10.2.21,l.chen,process_normal,git.exe,Pulled repository updates
+2026-12-21T08:52:14Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T08:54:51Z,WKSTN-33,10.10.2.33,m.davis,process_normal,notepad.exe,Opened release notes
+2026-12-21T08:57:18Z,WKSTN-45,10.10.2.45,r.kim,process_normal,python.exe,Ran unit tests
+2026-12-21T08:59:40Z,WKSTN-52,10.10.2.52,s.garcia,process_normal,winword.exe,Opened quarterly report
+2026-12-21T09:02:09Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T09:04:32Z,WKSTN-61,10.10.2.61,k.nguyen,process_normal,chrome.exe,Opened ticket queue
+2026-12-21T09:07:15Z,WKSTN-18,10.10.2.18,j.miller,process_normal,excel.exe,Opened ops schedule
+2026-12-21T09:09:50Z,FILE-SRV-01,10.10.1.20,system,service_status,services.exe,Disk health check passed
+2026-12-21T09:12:10Z,WKSTN-14,10.10.2.14,a.patel,process_normal,teams.exe,Audio meeting session active
+2026-12-21T09:14:15Z,APP-WIN-01,203.0.113.45,j.miller,logon_success,winlogon.exe,Remote session authenticated from external source
+2026-12-21T09:15:48Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T09:16:40Z,APP-WIN-01,203.0.113.45,j.miller,process_powershell,powershell.exe,Simulated suspicious PowerShell invocation: powershell.exe -NoProfile -Command SIMULATED_SCRIPT_A
+2026-12-21T09:17:05Z,APP-WIN-01,203.0.113.45,j.miller,process_powershell,powershell.exe,Simulated suspicious PowerShell invocation: powershell.exe -ExecutionPolicy Bypass -Command SIMULATED_SCRIPT_B
+2026-12-21T09:19:22Z,WKSTN-21,10.10.2.21,l.chen,process_normal,chrome.exe,Opened build dashboard
+2026-12-21T09:21:47Z,WKSTN-33,10.10.2.33,m.davis,process_normal,outlook.exe,Background mail sync
+2026-12-21T09:24:11Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T09:26:39Z,WKSTN-45,10.10.2.45,r.kim,process_normal,code.exe,Saved workspace files
+2026-12-21T09:29:04Z,WKSTN-52,10.10.2.52,s.garcia,process_normal,excel.exe,Refreshed pivot table
+2026-12-21T09:31:28Z,WKSTN-61,10.10.2.61,k.nguyen,process_normal,slack.exe,Background notification sync
+2026-12-21T09:34:02Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T09:36:25Z,FILE-SRV-01,10.10.1.20,system,service_status,services.exe,Shadow copy check completed
+2026-12-21T09:38:51Z,WKSTN-14,10.10.2.14,a.patel,process_normal,winword.exe,Saved meeting summary
+2026-12-21T09:41:14Z,WKSTN-21,10.10.2.21,l.chen,logon_failed,winlogon.exe,Single mistyped password attempt
+2026-12-21T09:41:30Z,WKSTN-21,10.10.2.21,l.chen,logon_success,winlogon.exe,Interactive workstation sign-in
+2026-12-21T09:44:08Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T09:46:33Z,WKSTN-33,10.10.2.33,m.davis,process_normal,teams.exe,Chat message activity
+2026-12-21T09:49:12Z,WKSTN-45,10.10.2.45,r.kim,process_normal,git.exe,Committed documentation change
+2026-12-21T09:51:40Z,WKSTN-52,10.10.2.52,s.garcia,process_normal,outlook.exe,Calendar reminder check
+2026-12-21T09:54:05Z,APP-WIN-01,10.10.1.5,svc_mon,service_status,services.exe,Monitoring agent heartbeat OK
+2026-12-21T09:56:29Z,WKSTN-61,10.10.2.61,k.nguyen,process_normal,chrome.exe,Opened metrics chart
+2026-12-21T09:58:18Z,WKSTN-18,10.10.2.18,j.miller,process_normal,outlook.exe,Background mail sync
+2026-12-21T09:59:10Z,FILE-SRV-01,10.10.1.20,system,service_status,services.exe,Archive service healthy
