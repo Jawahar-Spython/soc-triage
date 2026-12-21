@@ -1,3 +1,12 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0a122a70-0154-484e-8852-278f1c957c2c" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/01dc7566-4aaa-4ff6-9ccb-981e53c50dbe" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/38c8a50e-2263-43fb-94fc-49f7acc33b48" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/83b5cfde-811b-4aa2-9979-859ca1a2480f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8b760cd8-6b03-4898-a10c-609229388c4a" />
+
+
+
+
 # SOC Alert Triage & Attack Chain Dashboard
 
 A lightweight, explainable **Security Operations Center (SOC) Alert Triage** web application built with **Python**, **Pandas**, and **Streamlit**. It normalizes multi-source security logs into a unified schema, suppresses noise, maps suspicious activity to **MITRE ATT&CK** tactics, correlates related alerts into multi-stage incidents, and exports ready-to-share incident reports.
@@ -91,14 +100,6 @@ soc-triage/
     ├── firewall.csv
     └── windows_events.csv
 ```
-
----
-
-## Screenshots
-
-*(Add 2–3 screenshots from `http://localhost:8501` here after uploading to GitHub: Correlated Incidents view, Risk Score Breakdown, and GDPR Privacy Mode.)*
-
----
 
 ## Roadmap (Planned Enhancements)
 
